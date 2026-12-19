@@ -1,0 +1,81 @@
+<doctype html> 
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>İlk Web Sayfam</title>
+<style>
+    body {
+         background-color:whitesmoke;
+         color:darkslategray;
+         font-family:Arial, sans-serif;
+         max-width: 700px;
+         margin: 40px auto;
+         padding: 20px;
+ }
+</style>
+</head>
+<body>
+
+<h1 style="color:darkblue;font-size:50px;"> Merhaba ben Aysima Akbulut</h1>
+<p> Aydın Adnan Menderes Üniversitesinde Yönetim Bilişim Sistemleri bölümü 1.sınıf öğrencisiyim.Teknoloji ve iş dünyasını birleştiren projeler geliştirmeyi öğreniyorum.</p>
+<hr>
+
+<h2 style="color:navy;border-bottom:2px solid lightgray;padding-bottom:6px;margin-top:28px;">Şu An Neler Öğreniyorum?</h2>
+<ul>
+<li>Octave ile Algoritma ve Programlama</li>
+<li>Excel ile Veri Analizi</li>
+<li>HTML ile Web Tasarımı</li>
+<li>Python ile Temel Programlama</li>
+</ul>
+<hr>
+
+<h2 style="color:navyblue; border-bottom:2px solid lightgray; padding-bottom: 6px; margin-top: 28px;">Projelerim ve Hedeflerim</h2>
+
+<div style="background-color:white; border:1px solid lightgray; border-radius:10px; padding:15px; margin-bottom:12px;">
+   <h3 style="color:royalblue; margin-top:0;">1. Kişisel Portfolyo Web Sayfası (Tamamlandı)</h3>
+   <p style="margin-bottom:0;">HTML ve temel CSS kullanarak kendi tanıtım sayfamı tasarladım.</p>
+</div>
+
+<div style="background-color:white; border:1px solid lightgray; border-radius:10px; padding:15px; margin-bottom:12px;">
+    <h3 style="color: royalblue; margin-top:0;">2. Excel ile Bütçe ve Veri Takip Tablosu (Yakında)</h3>
+    <p style="margin-bottom:0;">Temel formüller ve grafiklerle gelir-gider analizi yapan bir tablo hazırlamayı hedefliyorum.
+</div>
+
+<div style="background-color:white; border:1px solid lightgray; border-radius:10px; padding:15px; margin-bottom:12px;">
+     <h3 style="color:royalblue; margin-top:0;">3. Octave ile Hesaplama Programı (Yakında)</h3>
+     <p style="margin-bottom:0;">Algoritma mantığını pekiştirmek için not veya kredi hesaplayan küçük bir uygulama yazacağım.</p>
+</div>
+
+<div style="background-color:white; border:1px solid lightgray; border-radius:10px; padding:15px; margin-bottom:12px;">
+     <h3 style="color:royalblue; margin-top:0;">4. Python ile Otomatik Bütçe ve Rapor Aracı (Yakında)</h3>
+     <p style="margin-bottom:0;">Excel'deki gelir-gider verilerini okuyup özet rapor ve grafik üreten küçük bir betik yazmayı hedefliyorum.</p>
+</div>
+ 
+
+<h2>İletişim</h2>
+<p> Kodlarım: <a href="https://aysimakblt-boop.github.io/staj-portfolyo/" target="_blank">GitHub Profilim</a></p>
+<p>Bana ulaşmak için: <a href="mailto:aysimakblt@icloud.com">E-posta Gönder</a></p>
+
+<div style="margin-top:24px; padding:14px; border:1px solid lightgray; background-color:lightblue; border-radius:8px;">
+<button type="button" onclick="notDegistir()" style="background-color:lightgray">Günün Hedefini Göster</button>
+  <p id="gunun-notu" style="margin-top:8px;">Butona basarak sıradaki hedefimi gör.</p>
+</div>
+
+<script>
+  const hedefler = [
+     "Excel: Bütçe ve veri takip tablosu taslağı",
+     "Octave: Temel hesaplama ve algoritma denemesi",
+     "Web: GitHub ve Pages üzerinden yayınlanan ilk sürüm",
+     "Python: Excel verisi okuyan temel otomasyon betiği",
+];
+let i = 0;
+function notDegistir() {
+  document.getElementById("gunun-notu").textContent = hedefler[i % hedefler.length];
+  i++;
+
+}
+</script>
+
+</body>
+</html>
+
